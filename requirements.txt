@@ -1,0 +1,6 @@
+langgraph==1.0.4
+langchain-core==1.1.0
+langchain-google-genai==3.0.1
+langchain-tavily==0.2.13
+python-dotenv==1.2.1
+typing-extensions==4.15.0
